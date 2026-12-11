@@ -1,0 +1,10 @@
+grafana:
+  adminPassword: "<GRAFANA_ADMIN_PASSWORD>"
+  service:
+    type: ClusterIP
+
+prometheus:
+  service:
+    type: ClusterIP
+  prometheusSpec:
+    retention: 2d
